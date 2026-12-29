@@ -2,6 +2,14 @@
 
 Web app for importing cloud billing CSVs, visualizing spend, setting budgets, evaluating alerts, forecasting month-end cost, and generating explainable FinOps recommendations — **without** destructive cloud operations.
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Documentation render from this repository. The app runs in demo mode with no Supabase keys (see Quick start below), but the Next.js dev server exits in the capture VM, so no live UI capture was possible there.
+
 Runs in **demo mode** (in-memory store, no Supabase) or **live mode** (Supabase Auth + Postgres + RLS) after you connect a free project from the UI or `.env.local`.
 
 ## Prerequisites
